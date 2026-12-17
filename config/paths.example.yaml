@@ -1,0 +1,23 @@
+# Copy this file to config/paths.yaml and edit the paths for your machine.
+# config/paths.yaml is ignored by git, so local paths never end up in the repository.
+# Relative paths are read from the repository root.
+
+# --- snRNA-seq: mouse Seurat objects (.rds) ---
+mouse_excitatory: /path/to/mouse/EN.rds
+mouse_inhibitory: /path/to/mouse/IN.rds
+mouse_whole_ofc:  /path/to/mouse/whole_OFC.rds        # all cell types; used only for DecontX
+
+# --- snRNA-seq: human OFC (Frohlich et al. 2024, GEO GSE254569) ---
+human_h5ad:       /path/to/human/GSE254569_adata.h5ad
+human_subset_dir: /path/to/human/human_OFC_subset     # written by 01_prepare_human_OFC.py
+
+# --- snRNA-seq: Allen Human Multiple Cortical Areas (SMART-seq) ---
+allen_raw_dir:      /path/to/human/allen_multiple_cortical_areas   # metadata.csv + matrix.csv
+allen_profiles_dir: /path/to/human/allen_layer_profiles            # written by 02_prepare_allen_layers.py
+
+# --- histology: Allen ISH / connectivity working data ---
+# holds allen_cache/ (API downloads), ish_pool/ (ISH section TIFFs) and qupath_pool/ (ABBA project)
+histology_data_dir: /path/to/histology_data
+
+# --- outputs ---
+results_dir: results

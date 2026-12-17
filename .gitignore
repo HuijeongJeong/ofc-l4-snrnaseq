@@ -1,0 +1,25 @@
+# machine-specific paths
+config/paths.yaml
+
+# outputs and data (never committed)
+results/
+data/
+*.rds
+*.h5ad
+*.mtx
+*.npy
+*.nrrd
+*.tif
+*.tiff
+*.zip
+
+# environment / editor
+.Rproj.user/
+.Rhistory
+.RData
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store

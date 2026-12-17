@@ -1,0 +1,16 @@
+# Python environment for snrnaseq/04_cross_species/*.py and histology/
+name: ofc-l4
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - h5py
+  - anndata
+  - pillow
+  - tifffile
+  - requests
+  - pyyaml
